@@ -13,7 +13,7 @@ Welcome to the official wiki of **JSON2Media**! Here, you'll find comprehensive 
 - [Making Your First API Call](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#making-your-first-api-call)
 - [Understanding API Responses](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#understanding-api-responses)
 
-#### **API Versions**:
+#### **API Versions**
 - [Version v1](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1)
   - [Overview](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#overview)
   - [Endpoint](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#endpoint)
