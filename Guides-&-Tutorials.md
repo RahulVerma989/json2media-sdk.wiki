@@ -1,10 +1,10 @@
 Welcome to the "Guides & Tutorials" section of the JSON2Media API documentation. Here, we'll dive deep into the various features and capabilities of the API, ensuring you have all the knowledge you need to create stunning media assets.
 
-### Using Templates:
+## Using Templates
 
 Currently, the API v1 does not support using predefined templates. This means that every media asset you generate will be based on the specific JSON structure you provide in your request. While this offers a high degree of flexibility, it also means that you'll need to define every aspect of your design.
 
-### Customizing Media Output:
+## Customizing Media Output
 
 The API v1 supports two output media extensions: `png` and `jpeg`. This allows you to choose the format that best suits your needs.
 
@@ -18,14 +18,14 @@ To specify the output format, include the `outputMediaExtension` property in you
 }
 ```
 
-### Best Practices:
+## Best Practices
 
 1. **Define Clear Dimensions**: Always specify the width and height for your media asset to ensure consistent sizing.
 2. **Utilize Google Fonts**: With the entire Google Fonts library at your disposal, experiment with different fonts to find the perfect match for your design.
 3. **Optimize for Readability**: When overlaying text on images, ensure there's enough contrast between the text and the background.
 4. **Test Different Aspect Ratios**: Depending on where you'll use the media asset (e.g., Instagram, Facebook, website), try different aspect ratios to find the best fit.
 
-### Advanced Use Cases:
+## Advanced Use Cases
 
 **Creating a Watermarked Image**:
 
