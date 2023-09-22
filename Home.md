@@ -2,18 +2,18 @@ Welcome to the official wiki of **JSON2Media**! Here, you'll find comprehensive 
 
 ---
 
-#### **[Introduction](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction)**
+### **[Introduction](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction)**
 - [Features](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction#features)
 - [API Versions](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction#api-versions)
 - [Getting Started](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction#getting-started)
 
-#### **[Getting Started](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction#getting-started)**
+### **[Getting Started](https://github.com/RahulVerma989/json2media-sdk/wiki/Introduction#getting-started)**
 - [Prerequisites](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#prerequisites)
 - [Setting Up Your Environment](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#setting-up-your-environment)
 - [Making Your First API Call](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#making-your-first-api-call)
 - [Understanding API Responses](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#understanding-api-responses)
 
-#### **API Versions**
+### **API Versions**
 - [Version v1](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1)
   - [Overview](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#overview)
   - [Endpoint](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#endpoint)
@@ -25,27 +25,27 @@ Welcome to the official wiki of **JSON2Media**! Here, you'll find comprehensive 
   - [Integration](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#integration)
   - [Sample JSON Request](https://github.com/RahulVerma989/json2media-sdk/wiki/Version-v1#sample-json-request)
 
-#### **[Guides & Tutorials](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials)**
+### **[Guides & Tutorials](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials)**
 - [Using Templates](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#using-templates)
 - [Customizing Media Output](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#customizing-media-output)
 - [Best Practices](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#best-practices)
 - [Advanced Use Cases](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#advanced-use-cases)
 
-#### **[Resources](https://github.com/RahulVerma989/json2media-sdk/wiki/Resources)**
+### **[Resources](https://github.com/RahulVerma989/json2media-sdk/wiki/Resources)**
 - [Media Formats Supported](https://github.com/RahulVerma989/json2media-sdk/wiki/Resources#media-formats-supported)
 - [JSON Structure & Standards](https://github.com/RahulVerma989/json2media-sdk/wiki/Resources#json-structure--standards)
 
-#### **[FAQs](https://github.com/RahulVerma989/json2media-sdk/wiki/FAQs)**
+### **[FAQs](https://github.com/RahulVerma989/json2media-sdk/wiki/FAQs)**
 
-#### **[Changelog](https://github.com/RahulVerma989/json2media-sdk/wiki/Changelog)**
-- [Version Updates & Changes:](https://github.com/RahulVerma989/json2media-sdk/wiki/Changelog#version-updates--changes)
+### **[Changelog](https://github.com/RahulVerma989/json2media-sdk/wiki/Changelog)**
+- [Version Updates & Changes](https://github.com/RahulVerma989/json2media-sdk/wiki/Changelog#version-updates--changes)
 
-#### **[Support & Community](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community)**
+### **[Support & Community](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community)**
 - [Contact Us](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community#contact-us)
 - [Community Forum](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community#community-forum)
 - [Report an Issue](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community#report-an-issue)
 
-#### **[API Status](https://github.com/RahulVerma989/json2media-sdk/wiki/API-Status)**
+### **[API Status](https://github.com/RahulVerma989/json2media-sdk/wiki/API-Status)**
 - [Live Status](https://github.com/RahulVerma989/json2media-sdk/wiki/API-Status#live-status)
 - [Incident History](https://github.com/RahulVerma989/json2media-sdk/wiki/API-Status#incident-history)
 
