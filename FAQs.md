@@ -1,58 +1,58 @@
-**1. What is JSON2Media?**
+#### **1. What is JSON2Media?**
 
 JSON2Media is an API service that allows you to generate media, such as images, by sending a structured JSON request. This enables developers to dynamically create media content without manual intervention.
 
 ---
 
-**2. How do I start using JSON2Media?**
+#### **2. How do I start using JSON2Media?**
 
 To start using JSON2Media, send a POST request to `https://json2media.com/v1/` with a properly structured JSON payload. The API will process your request and return a URL pointing to the generated media.
 
 ---
 
-**3. Is JSON2Media free to use?**
+#### **3. Is JSON2Media free to use?**
 
 Yes, JSON2Media is currently free to use. However, there is a rate limit of 10 requests per 60 seconds for all users to ensure fair usage.
 
 ---
 
-**4. What output formats does JSON2Media support?**
+#### **4. What output formats does JSON2Media support?**
 
 As of version v1, JSON2Media supports `png` and `jpeg` as output media extensions.
 
 ---
 
-**5. Can I use custom fonts with JSON2Media?**
+#### **5. Can I use custom fonts with JSON2Media?**
 
 Currently, JSON2Media supports all Google Fonts. You can specify the font you want to use in the `fontFamily` property of your JSON request.
 
 ---
 
-**6. I received an error message. What should I do?**
+#### **6. I received an error message. What should I do?**
 
 If you receive an error message, first check the structure of your JSON request to ensure it's correctly formatted. If you're still facing issues, refer to the "Understanding API Responses" section on the 'Getting Started' page for more details on error messages.
 
 ---
 
-**7. How can I avoid hitting the rate limit?**
+#### **7. How can I avoid hitting the rate limit?**
 
 To avoid hitting the rate limit, ensure you're making no more than 10 requests per 60 seconds. If you have a use case that requires more frequent requests, consider reaching out to the JSON2Media team for potential solutions.
 
 ---
 
-**8. Are there any predefined templates I can use?**
+#### **8. Are there any predefined templates I can use?**
 
 As of version v1, JSON2Media does not support using predefined templates. You have the flexibility to structure your JSON request as needed to generate custom media.
 
 ---
 
-**9. Can I integrate JSON2Media with my web application?**
+#### **9. Can I integrate JSON2Media with my web application?**
 
 Absolutely! You can integrate JSON2Media with any application that can make HTTP requests. We provide integration examples for various languages, including PHP, JavaScript, Python, and more.
 
 ---
 
-**10. I have a feature request or found a bug. How can I report it?**
+#### **10. I have a feature request or found a bug. How can I report it?**
 
 We value feedback from our users. If you have a feature request or found a bug, please reach out to us through the "Report an Issue" section or join our community forum to discuss.
 
