@@ -1,6 +1,6 @@
 Welcome to the "Integration Examples" section of the JSON2Media API documentation. Here, we'll walk you through integrating the JSON2Media API with various programming languages. By the end of this guide, you'll be able to generate media assets from JSON requests in your preferred language.
 
-### PHP Integration:
+## PHP Integration
 
 PHP is a popular server-side scripting language. To make a request to the JSON2Media API using PHP, you can use the `curl` function.
 
@@ -53,7 +53,7 @@ curl_close($ch);
 ?>
 ```
 
-### JavaScript Integration:
+## JavaScript Integration
 
 JavaScript is the scripting language of the web. You can use the Fetch API or XMLHttpRequest to make requests to the JSON2Media API.
 
@@ -92,7 +92,7 @@ fetch(url, {
 .catch(error => console.error('Error:', error));
 ```
 
-### Python Integration:
+## Python Integration
 
 Python is a versatile language known for its simplicity. You can use the `requests` library to make API requests in Python.
 
@@ -133,7 +133,7 @@ print(response.json())
 
 **Note**: Ensure you have the `requests` library installed using `pip install requests`.
 
-### Node.js Integration:
+## Node.js Integration
 
 Node.js is a server-side JavaScript runtime. For making HTTP requests in Node.js, one of the popular libraries is `axios`. Here's how you can integrate the JSON2Media API using `axios` in Node.js:
 
