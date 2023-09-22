@@ -1,4 +1,4 @@
-#### Media Formats Supported:
+## Media Formats Supported
 
 JSON2Media v1 currently supports the following media formats for output:
 
@@ -10,7 +10,7 @@ As we continue to develop and expand our services, we'll be adding more formats 
 
 ---
 
-#### JSON Structure & Standards:
+## JSON Structure & Standards
 
 To ensure smooth processing and accurate media generation, it's essential to structure your JSON request correctly. Here's a brief overview:
 
