@@ -1,4 +1,4 @@
-### Version Updates & Changes
+## Version Updates & Changes
 
 **v1**:
 - Initial release.
