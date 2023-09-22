@@ -1,7 +1,7 @@
-## Overview:
+## Overview
 Version v1 of the JSON2Media API is designed to provide developers with a straightforward way to generate images with text overlays. By sending a structured JSON request, developers can create customized media assets without the need for complex graphic design tools. The API processes the JSON request from top to bottom, ensuring that the generated image matches the specified design.
 
-### Endpoint:
+## Endpoint
 - **URL**: `https://json2media.com/v1/`
 - **Method**: `POST`
 - **Payload**: JSON structure containing image and text properties.
@@ -18,9 +18,9 @@ Version v1 of the JSON2Media API is designed to provide developers with a straig
   }
   ```
 
-### Features:
+## Features
 
-#### Container:
+### Container
 The container represents the base canvas or background on which all other elements (like images and text) are placed. It has the following properties:
 
 - **Width & Height**: Define the dimensions of the generated image. Defaults to 1080x1080 pixels.
@@ -28,14 +28,14 @@ The container represents the base canvas or background on which all other elemen
 - **Output Media Extension**: Specifies the format of the generated image. Default is "png".
 - **Background Color**: Sets the background color of the image. Default is black (`#000000`).
 
-#### Image Elements:
+### Image Elements
 Image elements allow you to place external images on the container. They come with the following properties:
 
 - **URL**: The source URL of the image.
 - **Position**: Determines where the image is placed on the container. By default, images are centered both vertically and horizontally.
 - **Width & Height**: Define the dimensions of the image. If not specified, the original dimensions of the image are used.
 
-#### Text Elements:
+### Text Elements
 Text elements enable you to overlay text on the container or on top of image elements. They have a rich set of properties to customize the appearance:
 
 - **Text**: The actual content you want to display.
@@ -46,13 +46,13 @@ Text elements enable you to overlay text on the container or on top of image ele
 - **Position**: Determine where the text appears on the container.
 - **Padding**: Adjust the space around the text for better design flexibility.
 
-### Rate Limits:
+### Rate Limits
 To ensure fair usage and maintain the quality of service, the API imposes a rate limit. Currently, all users can make up to 10 requests every 60 seconds. As the API is entirely free at this stage, this limit applies to everyone.
 
-### Integration:
+### Integration
 To integrate with the JSON2Media API, developers need to send a POST request to the provided endpoint with the desired JSON structure. The API will then process the request and return a URL pointing to the generated image.
 
-### Sample JSON Request:
+### Sample JSON Request
 ```json
 {
     "aspectRatio": "4:5",
