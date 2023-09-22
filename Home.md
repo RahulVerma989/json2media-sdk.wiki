@@ -51,13 +51,13 @@ Welcome to the official wiki of **JSON2Media**! Here, you'll find comprehensive 
 
 ---
 
-**About JSON2Media**:
+## **About JSON2Media**
 
 JSON2Media is a powerful API designed to convert structured JSON data into media content. With just a simple JSON request, you can generate images with text overlays, customize media outputs, and much more. Our goal is to simplify media generation, making it accessible and efficient for developers worldwide.
 
 ---
 
-**Contribute & Collaborate**:
+## **Contribute & Collaborate**
 
 We believe in the power of community. If you have suggestions, feedback, or would like to contribute to the development of JSON2Media, please reach out. We're always eager to collaborate and grow together.
 
