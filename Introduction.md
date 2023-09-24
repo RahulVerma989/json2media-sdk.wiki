@@ -10,7 +10,7 @@ Welcome to the JSON2Media API! Our API allows developers and businesses to seaml
 ## API Versions
 We believe in continuous improvement, and as such, our API will evolve over time. To ensure backward compatibility and provide you with the latest features, we maintain different versions of our API. Always refer to the specific version documentation you're using to avoid any discrepancies.
 
-* **[v1](https://json2media.com/v1/):** Initial release with basic features.
+* **[v1](https://json2media.com/v1/):** Initial release with basic features, including Unsplash integration and improved text box rendering.
 * **v2:** Enhanced media generation with added templates (Coming soon).
 
 **NOTE: Always specify the API version in your endpoint URL (e.g., /v1/endpoint-name).**
