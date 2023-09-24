@@ -12,4 +12,4 @@ Join our community forum to discuss ideas, share your creations, ask questions, 
 
 ## Report an Issue
 
-Encountered a bug or facing issues? Please report it through our "Report an Issue" section on the website. Provide as much detail as possible to help us understand and address the problem promptly.
+Encountered a bug or facing issues? Please report it through our [Issues](https://github.com/RahulVerma989/json2media-sdk/issues) in our repository or you can email us on [support@json2media.com](mailto:support@json2media.com) or you can go to "Report an Issue" section on the website. Provide as much detail as possible to help us understand and address the problem promptly.
