@@ -32,6 +32,8 @@ The container represents the base canvas or background on which all other elemen
 Image elements allow you to place external images on the container. They come with the following properties:
 
 - **URL**: The source URL of the image.
+- **Image Query:** You can now use `imageQuery` to fetch images from [unsplash](https://unsplash.com) based on search terms.
+- **Image Source:** You can use `imageSource` to specify the source of the image (default is 'unsplash'). 
 - **Position**: Determines where the image is placed on the container. By default, images are centered both vertically and horizontally.
 - **Width & Height**: Define the dimensions of the image. If not specified, the original dimensions of the image are used.
 
