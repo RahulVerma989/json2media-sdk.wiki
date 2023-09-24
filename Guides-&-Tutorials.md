@@ -4,6 +4,81 @@ Welcome to the "Guides & Tutorials" section of the JSON2Media API documentation.
 
 Currently, the API v1 does not support using predefined templates. This means that every media asset you generate will be based on the specific JSON structure you provide in your request. While this offers a high degree of flexibility, it also means that you'll need to define every aspect of your design.
 
+## Using Unsplash as an Image Source
+
+* **Initialize Your Request:** Start by creating a JSON request for your media. This will include properties like `width`, `height`, `backgroundColor`, and an `elements` array.
+* **Add an Image Element:** Within the elements array, add an object for the image you want to fetch. Set its type to "image".
+* **Use imageQuery:** Specify the `imageQuery` property within the image object. This is the search term or query you want to use to fetch an image from Unsplash. For example, "sunset" or "cityscape" or "children playing in garden".
+* **Set imageSource to Unsplash:** By default, the `imageSource` is set to 'unsplash'. However, to be explicit, you can set the `imageSource` property to "unsplash".
+* **Send the Request:** Once your JSON request is set up, send it to the API endpoint to receive your media with the desired Unsplash image.
+
+Sample Request: 
+```json
+{
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": "1:1",
+    "outputMediaExtension": "png",
+    "backgroundColor": "#000000",
+    "elements": [
+        {
+            "type": "image",
+            "imageQuery": "city dusk",
+            "imageSource": "unsplash",
+            "position": {
+                "vertical": "center",
+                "horizontal": "center"
+            }
+        },
+        {
+            "type": "text",
+            "text": "City Dreams",
+            "fontSize": 48,
+            "color": "#ffffffaa",
+            "fontFamily": {
+                "name": "poppins",
+                "url": null
+            },
+            "bold": true,
+            "position": {
+                "vertical": "top",
+                "horizontal": "center"
+            },
+            "padding": {
+                "top": 40
+            }
+        },
+        {
+            "type": "text",
+            "text": "\"Where dreams take flight.\"",
+            "fontSize": 32,
+            "color": "#ffffffaa",
+            "fontFamily": {
+                "name": "poppins",
+                "url": null
+            },
+            "italic": true,
+            "position": {
+                "vertical": "center",
+                "horizontal": "center"
+            }
+        }
+    ]
+}
+```
+
+API Response:
+```json
+{
+    "mediaUrl": "https://json2media.com/uploads/651041f8dccb3.png"
+}
+```
+
+Output Image:
+
+![651041f8dccb3](https://github.com/RahulVerma989/json2media-sdk/assets/48805821/cec2fb49-a6c7-49d0-b1b7-5dc61104dd49)
+
+
 ## Customizing Media Output
 
 The API v1 supports two output media extensions: `png` and `jpeg`. This allows you to choose the format that best suits your needs.
@@ -13,7 +88,7 @@ To specify the output format, include the `outputMediaExtension` property in you
 
 ```json
 {
-    "outputMediaExtension": "jpeg",
+    "outputMediaExtension": "png",
     ...
 }
 ```
