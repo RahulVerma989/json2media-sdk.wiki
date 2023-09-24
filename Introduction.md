@@ -5,6 +5,7 @@ Welcome to the JSON2Media API! Our API allows developers and businesses to seaml
 * **Template Customization:** Create unique templates for automation, ensuring consistency across all generated media.
 * **High-Quality Output:** Get sharp, high-resolution media tailored to your needs.
 * **Global Reach:** Designed to serve users from all around the world with low latency.
+* **Integrated Unsplash Image Source:** Fetch high-quality images from Unsplash directly using image queries. :star_struck: 
 
 ## API Versions
 We believe in continuous improvement, and as such, our API will evolve over time. To ensure backward compatibility and provide you with the latest features, we maintain different versions of our API. Always refer to the specific version documentation you're using to avoid any discrepancies.
