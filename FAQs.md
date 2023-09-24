@@ -30,7 +30,7 @@ Currently, JSON2Media supports all Google Fonts. You can specify the font you wa
 
 #### **6. I received an error message. What should I do?**
 
-If you receive an error message, first check the structure of your JSON request to ensure it's correctly formatted. If you're still facing issues, refer to the "Understanding API Responses" section on the 'Getting Started' page for more details on error messages.
+If you receive an error message, first check the structure of your JSON request to ensure it's correctly formatted. If you're still facing issues, refer to the [Understanding API Responses](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started#understanding-api-responses) section on the [Getting Started](https://github.com/RahulVerma989/json2media-sdk/wiki/Getting-Started) page for more details on error messages.
 
 ---
 
@@ -54,17 +54,25 @@ Absolutely! You can integrate JSON2Media with any application that can make HTTP
 
 #### **10. How do I use the Unsplash integration?**
 
-To use the Unsplash integration, simply set the imageSource property to "unsplash" in your image element and provide a search term or query using the imageQuery property. The API will fetch a relevant image from Unsplash based on your query.
-What are the imageQuery and imageSource properties?
+To use the Unsplash integration, simply set the `imageSource` property to "unsplash" in your image element and provide a search term or query using the `imageQuery` property. The API will fetch a relevant image from Unsplash based on your query. Please follow our guide [Using Unsplash as an Image Source](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#using-unsplash-as-an-image-source) in depth understanding.
 
-The imageQuery property allows you to specify a search term or query to fetch an image from a specified source. The imageSource property determines from which source the image should be fetched. Currently, the default and primary source available is Unsplash.
-How has the text box rendering been improved?
+---
+
+#### **11. What are the imageQuery and imageSource properties?**
+
+The `imageQuery` property allows you to specify a search term or query to fetch an image from a specified source. The `imageSource` property determines from which source the image should be fetched. Currently, the default and primary source available is [Unsplash](https://unsplash.com/). Please follow our [Guides & Tutorials](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials) for better understanding.
+
+---
+
+#### **12. How has the text box rendering been improved?**
 
 The text box rendering has seen several enhancements. These include the ability to add adaptive backgrounds to ensure text readability, improved padding options for design flexibility, a wider range of typography choices with new font integrations, and precise positioning options for perfect alignment.
 
-#### **10. I have a feature request or found a bug. How can I report it?**
+---
 
-We value feedback from our users. If you have a feature request or found a bug, please reach out to us through the "Report an Issue" section or join our community forum to discuss.
+#### **13. I have a feature request or found a bug. How can I report it?**
+
+We value feedback from our users. If you have a feature request or found a bug, please reach out to us through the [Report an Issue](https://github.com/RahulVerma989/json2media-sdk/wiki/Support-&-Community#report-an-issue) section or join our community forum to discuss.
 
 ---
 
