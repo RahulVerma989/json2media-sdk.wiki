@@ -27,6 +27,7 @@ Welcome to the official wiki of **JSON2Media**! Here, you'll find comprehensive 
 
 ### **[Guides & Tutorials](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials)**
 - [Using Templates](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#using-templates)
+- [Using Unsplash as an Image Source](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#using-unsplash-as-an-image-source)
 - [Customizing Media Output](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#customizing-media-output)
 - [Best Practices](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#best-practices)
 - [Advanced Use Cases](https://github.com/RahulVerma989/json2media-sdk/wiki/Guides-&-Tutorials#advanced-use-cases)
