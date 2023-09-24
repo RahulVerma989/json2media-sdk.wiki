@@ -23,30 +23,42 @@ Version v1 of the JSON2Media API is designed to provide developers with a straig
 ### Container
 The container represents the base canvas or background on which all other elements (like images and text) are placed. It has the following properties:
 
-- **Width & Height**: Define the dimensions of the generated image. Defaults to 1080x1080 pixels.
-- **Aspect Ratio**: Determines the proportion between the width and height. Default is "1:1".
-- **Output Media Extension**: Specifies the format of the generated image. Default is "png".
-- **Background Color**: Sets the background color of the image. Default is black (`#000000`).
+- `width` & `height` define the dimensions of the generated image. Defaults to 1080x1080 pixels.
+- `aspectRatio` determines the proportion between the width and height. Default is "1:1".
+- `outputMediaExtension` specifies the format of the generated image. Default is "png".
+- `backgroundColor` sets the background color of the image. Default is black `#00000000`.
 
 ### Image Elements
 Image elements allow you to place external images on the container. They come with the following properties:
 
-- **URL**: The source URL of the image.
-- **Image Query:** You can now use `imageQuery` to fetch images from [unsplash](https://unsplash.com) based on search terms.
-- **Image Source:** You can use `imageSource` to specify the source of the image (default is 'unsplash'). 
-- **Position**: Determines where the image is placed on the container. By default, images are centered both vertically and horizontally.
-- **Width & Height**: Define the dimensions of the image. If not specified, the original dimensions of the image are used.
+- `url` is the source URL of the image.
+- `imageQuery` is used `imageQuery` to fetch images from [unsplash](https://unsplash.com) based on search terms.
+- `imageSource` is used `imageSource` to specify the source of the image (default is 'unsplash'). 
+- `position` array determines where the image is placed on the container. By default, images are centered both `vertically` and `horizontally`. Their values can be:
+   - `center`,
+   - `right`,
+   - `left`,
+   - `top`,
+   - `bottom`,
+   - any number whose unit will be `pixels`.
+- `width` & `height` defines the dimensions of the image. If not specified, the original dimensions of the image are used.
 
 ### Text Elements
 Text elements enable you to overlay text on the container or on top of image elements. They have a rich set of properties to customize the appearance:
 
-- **Text**: The actual content you want to display.
-- **Font Size**: Size of the text. Default is 16 pixels.
-- **Color & Background Color**: Text and background colors. Defaults are black text with a transparent background.
-- **Font Family**: Choose from a variety of fonts. Default is "poppins".
-- **Text Decoration**: Style the text with underline, overline, etc. Default is "none".
-- **Position**: Determine where the text appears on the container.
-- **Padding**: Adjust the space around the text for better design flexibility.
+- `text` is the actual content you want to display.
+- `fontSize` is the size of the text. Default value is `16` and the usit is `pixels`.
+- `color` & `backgroundColor` defines the text color and the background colors. Defaults are black text with a transparent background.
+- `fontFamily` is to choose from a variety of google fonts. Default is "poppins".
+- `textDecoration` is to style the text with `underline`, `overline`, and `lineThrough`. Default is "none".
+- `position` array determines where the text appears on the container. It has two properties `horizontal` and `vertical`. Their values can be:
+   - `center`,
+   - `right`,
+   - `left`,
+   - `top`,
+   - `bottom`,
+   - any number whose unit will be `pixels`.
+- `padding` adjusts the space around the text for better design flexibility.
 
 ### Rate Limits
 To ensure fair usage and maintain the quality of service, the API imposes a rate limit. Currently, all users can make up to 10 requests every 60 seconds. As the API is entirely free at this stage, this limit applies to everyone.
