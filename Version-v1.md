@@ -51,10 +51,10 @@ Text elements enable you to overlay text on the container or on top of image ele
 ### Rate Limits
 To ensure fair usage and maintain the quality of service, the API imposes a rate limit. Currently, all users can make up to 10 requests every 60 seconds. As the API is entirely free at this stage, this limit applies to everyone.
 
-### Integration
+## Integration
 To integrate with the JSON2Media API, developers need to send a POST request to the provided endpoint with the desired JSON structure. The API will then process the request and return a URL pointing to the generated image.
 
-### Sample JSON Request
+## Sample JSON Request
 ```json
 {
     "aspectRatio": "4:5",
